@@ -1,0 +1,7 @@
+﻿.env
+.venv/
+__pycache__/
+chroma_db_old/
+chroma_db_book_old/
+chroma_db_hf/
+tempCodeRunnerFile.py
